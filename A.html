@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="pop1"></p>
+    <p id="pop2"></p>
+    <script>
+        var cats = ["Persian","Ginger","Siamese","Orential Shorthair"]
+        
+        document.getElementById("demo").innerHTML = cats.join(" and ")
+
+        document.getElementById("pop1").innerHTML = cats
+
+        cats.pop()
+        document.getElementById("pop1").innerHTML = cats.join(" and ")
+    </script>
+</body>
+</html>
